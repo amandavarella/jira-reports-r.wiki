@@ -1,6 +1,6 @@
 https://groovyconsole.appspot.com/  
 
-
+//Before copying the code, click on edit mode, then copy
 
 //Cumulative Flow
 
